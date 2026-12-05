@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+.env.*
+*.pem
+*.key
+private/
+personal/
+*personal*.html
+*.local.md
+playwright-report/
+test-results/
