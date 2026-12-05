@@ -2,6 +2,8 @@
 
 **科研直觉与科学发现** · 公开阅读版 v0.3
 
+[在线阅读全书](https://zechengshen.github.io/research-taste/)
+
 这是一套跨数学、物理、自然科学、计算与 AI 的科研思维课程。通过真实经典论文理解问题起点、关键观察、数学结构、实验证据及能力边界，并以开放性的 Frontier Exploration 练习探索后续研究机会。
 
 ## 阅读
@@ -35,10 +37,11 @@
 ```bash
 python -m pip install -r requirements.txt
 npm install
-python build.py
+python -X utf8 build.py
+python -X utf8 tools/validate_site.py
 ```
 
-将本目录完整上传至独立仓库，GitHub Pages 可选择主分支根目录 `/` 作为发布源。页面文件本身不需要服务器。编辑过程中不要混入任何未公开的研究材料、内部记录、个人数据或源代码。
+更新章节后，将 Markdown 源文件、生成的 `index.html` 及对应的版本记录一起提交到 `main`。GitHub Pages 从该分支根目录 `/` 发布。发布后打开上方阅读链接复核。编辑过程中不要混入任何未公开的研究材料、内部记录、个人数据或源代码。
 
 ## 编辑说明
 
