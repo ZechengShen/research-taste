@@ -5,6 +5,7 @@ This repository is the **public reading edition** of a cross-disciplinary scient
 ## Editorial contract
 
 - Preserve stable Part-local chapter IDs and the existing seven-part taxonomy. Add new lessons at the end of a Part or in a clearly designated advanced series; do not silently renumber existing links.
+- Organize lessons around transferable abilities rather than individual celebrity profiles. Preserve understanding, explanation, curiosity, play and theory creation as independent valuable activities; do not require every exploration to have practical payoff, benchmark or deliverable. When facing anomalies, preserve established knowledge and identify the actual level of revision needed; compare explanation, scope, local extension and core replacement.
 - Keep the course centered on original scientific questions, observations, derivations, established capabilities, mechanism, current and potential boundaries, and concrete extensions. Prefer constructive frontier exploration over reflexive caveats.
 - Distinguish primary-source claims and data from teaching examples, reconstructed derivations, and new research hypotheses. Check original references when making substantive factual edits; do not invent quotations, experiments, or citations.
 - Public examples must be independently meaningful across disciplines. Never import private project records, unpublished internal results, personal notes, credentials, local absolute paths, or chat exports. Do not commit personal editions or their contents even temporarily.

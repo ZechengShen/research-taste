@@ -53,3 +53,7 @@ $$PU^2P=(PUP)^2+PUQUP.$$
 如果一种表示中的计算障碍来自不必要的中间变量，可以寻找等价表示。开放系统的有效动力学、随机过程的轨迹分布、最优控制中的作用量，都是适合研究历史与端点关系的场景。
 
 <details class="frontier"><summary>能力边界探索：如何使相消变成有用计算？</summary><p>构造一个三态 Hamiltonian，两个态属于目标子空间、第三个态属于辅助空间。分别计算直接目标空间演化、终点投影和频繁投影的结果。扫描辅助态能量与耦合，研究相干返回项何时产生有效跃迁，什么时候主要表现为不可恢复的泄漏。</p></details>
+
+## 不同表示怎样发展成新的物理理解？
+
+延伸阅读：[1965 年诺贝尔奖演讲](https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/)；[The Character of Physical Law](https://www.feynmanlectures.caltech.edu/fml.html)；[Quantum Behavior](https://www.feynmanlectures.caltech.edu/III_01.html)。[I.07](#I.07) 研究解释如何产生预测，[III.25](#III.25) 从多个原子运动图景推导变分激发能，[VII.08](#VII.08) 讨论不预设应用的探索。[棘轮与棘爪](https://www.feynmanlectures.caltech.edu/I_46.html) 是另一个例子：补回棘爪自身的热涨落解释同温平衡下不能持续输出净功，改变温度等驱动条件又打开非平衡研究空间。

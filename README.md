@@ -1,32 +1,36 @@
 # Research Taste & Research Craft
 
-**科研直觉与科学发现** · 公开阅读版 v0.3
-
-[在线阅读全书](https://zechengshen.github.io/research-taste/)
+**科研直觉与科学发现** · 公开阅读版 v0.4
 
 这是一套跨数学、物理、自然科学、计算与 AI 的科研思维课程。通过真实经典论文理解问题起点、关键观察、数学结构、实验证据及能力边界，并以开放性的 Frontier Exploration 练习探索后续研究机会。
+
+[在线阅读网站](https://zechengshen.github.io/research-taste/)
 
 ## 阅读
 
 直接在浏览器打开 `index.html`。公式已预渲染为 SVG，正文、公式、图示和交互示例无需联网；原始论文链接需要网络。可使用目录检索、已读标记和打印功能。
 
-本版共 68 章（较 v0.2 增加 32 章）。章节编号为各 Part 内稳定编号。
+本版共 85 章（较 v0.3 增加 17 章，并扩展含 V.03 在内的 9 章）。章节编号为各 Part 内稳定编号。
 
 | 课程部分 | 本版收录 / 计划 |
 |---|---:|
-| I. 选题与科研判断 | 6 / 6 |
-| II. 隐藏结构与数学表示 | 10 / 10 |
-| III. 复杂系统与自然机制 | 19 / 19 |
+| I. 选题与科研判断 | 7 / 7 |
+| II. 隐藏结构与数学表示 | 12 / 12 |
+| III. 复杂系统与自然机制 | 25 / 25 |
 | IV. 计算、学习与搜索 | 12 / 12 |
-| V. 实验、反证与科学边界 | 4 / 4 |
-| VI. 科研实践：读、想、做、写 | 10 / 10 |
-| VII. 科研杂谈与思想交锋 | 7 / 7 |
+| V. 实验、反证与科学边界 | 5 / 5 |
+| VI. 科研实践：读、想、做、写 | 14 / 14 |
+| VII. 科研杂谈与思想交锋 | 10 / 10 |
 
 七个 Part 已全部收录。李沐相关教学基于已确认的公开课程目录、视频章节及关联原始文献；不是字幕的逐字转录。
 
-## 进阶阅读专题
+## v0.4 的思想升级
 
-- [费曼专题：从提问到物理发现](library/feynman-reading-guide.md) — 原始讲座、论文与能力边界探索导读（不改变现有 68 章编号）。
+保留原68课编号。新增理解与解释、类比、通信可达性、自然形态与多层解释、光量子与原子理论、液氦变分理论、创造性思考、自由探索、数学创造、理论构造、生长及建设性讨论。扩展 Bell 的 EPR–Bohr–Bell 思想史；不设置独立人物专题。
+
+[从理解与解释开始阅读](https://zechengshen.github.io/research-taste/#I.07) · [理论生长](https://zechengshen.github.io/research-taste/#V.05) · [建设性讨论](https://zechengshen.github.io/research-taste/#VI.14)
+
+[原费曼导读的跨章节阅读路线](library/feynman-reading-guide.md)
 
 ## 文件结构与更新
 
@@ -42,10 +46,10 @@
 python -m pip install -r requirements.txt
 npm install
 python -X utf8 build.py
-python -X utf8 tools/validate_site.py
+python -X utf8 tools/validate_site.py --release-v04
 ```
 
-更新章节后，将 Markdown 源文件、生成的 `index.html` 及对应的版本记录一起提交到 `main`。GitHub Pages 从该分支根目录 `/` 发布。发布后打开上方阅读链接复核。编辑过程中不要混入任何未公开的研究材料、内部记录、个人数据或源代码。
+在现有仓库先核对远程 HEAD 与修改文件，合并源文稿及生成的 HTML；GitHub Pages 从 main 分支根目录发布。禁止覆盖其他人的新修改或强推。页面文件本身不需要服务器。编辑过程中不要混入任何未公开的研究材料、内部记录、个人数据或源代码。
 
 ## 编辑说明
 

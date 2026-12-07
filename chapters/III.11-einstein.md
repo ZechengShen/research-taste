@@ -27,3 +27,7 @@ $$D=\frac{k_BT}{6\pi\eta R},\qquad \langle X^2\rangle=\frac{k_BTt}{3\pi\eta R}.$
 <div class="demo" data-demo="brown"><h4>交互 · Stokes–Einstein</h4><label>粒子半径 μm <input type="range" min="0.1" max="2" step="0.05" value="0.5" data-param="r"></label><label>黏度 mPa·s <input type="range" min="0.5" max="10" step="0.5" value="1" data-param="v"></label><label>时间 s <input type="range" min="0.1" max="10" step="0.1" value="1" data-param="t"></label><output></output><p class="note">温度 298 K，一维 RMS 位移。</p></div>
 
 <details class="frontier"><summary>能力边界探索：如何利用不同时间尺度区分微观机制？</summary><p>测量 MSD 的对数斜率，并独立测量迁移率。改变黏度、粒径及温度，检查长时扩散、短时惯性和非平衡偏离的标度关系。</p></details>
+
+## 理解的生成能力
+
+爱因斯坦同年关于光量子的工作 [III.23](#III.23) 也利用统计形式推断不可见的组成单位。[I.07](#I.07) 讨论熟悉的时间与同时性概念如何通过操作定义变成科学问题。与 [V.03](#V.03) 的量子理论争论一起阅读，可以理解从概念、统计关系到独立预测的不同路径。

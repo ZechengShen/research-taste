@@ -50,6 +50,7 @@ class Page(HTMLParser):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--baseline-v03',action='store_true')
+    p.add_argument('--release-v04',action='store_true')
     args=p.parse_args()
     errors=[]
     sources={}
@@ -78,6 +79,10 @@ def main():
         counts=Counter(k.split('.')[0] for k in sources)
         if counts!=Counter(expected): errors.append(f'Unexpected v0.3 Part counts: {dict(counts)}')
         if (page.math,page.demos,page.details)!=(528,36,68): errors.append('Unexpected v0.3 formula/demo/exercise counts')
+    if args.release_v04:
+        expected={'I':7,'II':12,'III':25,'IV':12,'V':5,'VI':14,'VII':10}
+        if Counter(k.split('.')[0] for k in sources)!=Counter(expected): errors.append('Unexpected v0.4 Part counts')
+        if page.details!=85 or page.demos!=47: errors.append(f'Unexpected v0.4 exercises/demos: {page.details}/{page.demos}')
     js_status='NOT_RUN (node not available)'
     if shutil.which('node'):
         for script in page.scripts:
